@@ -1,0 +1,7 @@
+In JavaScript there are three main types of inheritance.  These are differential, concatenative, and functional inheritance.  Each has it's own unique use cases, and are described as follows:
+
+Differential inheritance (also know as delegation) occurs when new objects are created from a delegate prototype.  A delegate prototype is sort of like a template for a new object, and each new object gets a reference to this prototype. When accessing properties of the new object, the prototype chain will be checked all the way up to the root (Object.prototype) for a given property until found. It is useful in that memory is saved because methods can be shared amongst all objects.
+
+Concatenative inheritance occurs when object properties are copied, but a reference between objects receiving the copied properties is not stored. This type of inheritance is often used to set default states for objects. The Object.assign() and .extend() methods are common ways to achieve this. 
+
+Functional inheritance makes use of a factory function to achieve property inheritance. It can add properties using concatenative inheritance to extend properties of existing objects. This is commonly used to enforce private states. Private attributes can only be viewed with privileged methods, which are methods contained within the closure function's scope.
