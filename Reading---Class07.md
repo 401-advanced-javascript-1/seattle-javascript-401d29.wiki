@@ -8,3 +8,5 @@ const router = express.Router()
 - router.param() - can call middleware for a certain route parameter. A route parameter can be defined by including a : before the path, i.e. /route/:param. Using the param you can create dynamic routing and functionality for your server.
 
 - app.route() - is a shortcut to express router.  Using this, you can  define multiple requests on a route.
+
+Although basic in nature, the Router express application can simplify a lot of router needs for an Express server.
