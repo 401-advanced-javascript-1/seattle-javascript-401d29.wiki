@@ -1,0 +1,3 @@
+Basic Authentication:
+
+Basic authentication is a basic way for users to provide a username and password with a web request. It is the simplest HTTP method for access control to information on the web. This method does not require cookies, logins, or session identifiers. The major problem with basic authentication is that it does not provide protection when credentials are transmitted. There is no encryption or hashing so information must be sent using HTTPS protocol. Also, because the authorization must be sent in the header, credentials must be cached by the web browser to avoid re-prompting the user for sign in information. An alternative to basic authentication is OAuth, which enables easy access authorization through third party resources.
