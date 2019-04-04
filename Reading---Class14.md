@@ -1,0 +1,6 @@
+Role based access control is a method for controlling user access to a system. User's are authorized for access based on their role and the predefined capabilities of the role which they have been assigned. It is particularly useful in the era of cloud computing because it gives a greater degree of access control to resources. The two types of users for a RBAC system are:
+
+- Account owner: this person has full permissions and access to the account. They are the primary contact.
+- Account user: users are granted a role by the account owner which specifies their access abilities
+
+A role describes the capabilities of a given class of user account. It creates security by limiting access to features beyond the expertise of any given user. For example, an editor should have rights to read/write/update properties for a given document. However, a general user should only have access to the read properties of a document. Maybe the team manager has access to all of these features, plus a delete property for the document. As you can see, this gives a great ability to specify and create access rights based on an individuals function.
