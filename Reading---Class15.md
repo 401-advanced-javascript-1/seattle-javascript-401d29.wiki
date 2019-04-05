@@ -1,4 +1,6 @@
-# Data Structures - Trees Terminology Cheatsheet
+## Data Structures - Trees Terminology Cheatsheet
+
+Here is a list of useful tree terms.
 
 - Node: individual current tree element
 - Root: top node in a tree
