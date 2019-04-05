@@ -1,4 +1,4 @@
-Data Structures - Trees Terminology Cheatsheet
+# Data Structures - Trees Terminology Cheatsheet
 
 - Node: individual current tree element
 - Root: top node in a tree
