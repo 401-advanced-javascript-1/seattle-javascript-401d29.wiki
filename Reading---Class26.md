@@ -2,7 +2,7 @@ React is a great framework for building interactive front end web applications. 
 
 - <div id="root></div>
 
-Everything inside of the root DOM node is controlled by the React DOM. To insert an element into the root DOM node, you must pass the element you want to render and the root node to the ReactDOM.render() function. The code should look something like this:
+Everything inside the root DOM node is controlled by the React DOM. To insert an element into the root DOM node, you must pass the element you want to render and the root node to the ReactDOM.render() function. The code should look something like this:
 
 - ReactDOM.render(elementYouWantToRender, document.getElementById('root'));
 
