@@ -1,4 +1,4 @@
-React is a great framework for building interactive front end web applications. At a fundamental level, react apps are built on elements. These are what a user actually sees on the screen and are the smallest building blocks of a react application. The basic approach to rendering with React is to create a "root" DOM node. This can typically be a <div> tag with an id of "root". So you're root would look something like this:
+React is a great framework for building interactive front end web applications. At a fundamental level, react apps are built on elements. These are what a user actually sees on the screen and are the smallest building blocks of a react application. The basic approach to rendering with React is to create a "root" DOM node. This can typically be a div tag with an id of "root". So you're root would look something like this:
 
 -<div id="root></div>
 
