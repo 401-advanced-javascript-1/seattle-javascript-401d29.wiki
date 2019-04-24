@@ -1,5 +1,5 @@
 # React Components
-Components are the building block of a React application. They are at their core, functions which accept input and returns a React element. There are two ways to define React components: using functions and using classes. The differences between the two ways is discussed below.
+Components are the building blocks of React applications. They are at their core, functions which accept input and return a React element. There are two ways to define React components: using functions and using classes. The differences between the two ways is discussed below.
 
 ### Functional Components
 These components are declared the same way any JS function is declared. They take in input properties and return a React element to the DOM. These components can't make use of the setState() method because they do not extend from the React.Component. This means the component does not have its own state. The main advantage of a functional component is they are easy to read and test. 
