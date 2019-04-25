@@ -1,0 +1,4 @@
+# Hash Tables
+Hash tables are a data structure used to store information. In a hash table, each index of the array contains a key:value pair. When these values are stored into the array, they are "hashed", or encoded. This gives the ability to quickly look up the location of the key in the data structure and is very useful for looking up information quickly. Compared to array iteration which gives a time Big O of O(n), a hash function is used to determine the exact location in the array that a given key:value pair is located, resulting in O(1) for time.
+
+Hash functions are used to determine where certain keys should be stored in a respective hash table. A collision occurs when key:value pairs are stored in the same index of an array. In this case, input values are "chained" to the given index. The hash function is then used to quickly determine the location of existing values and is the reason why these tables are so efficient for storing and retrieving data.
