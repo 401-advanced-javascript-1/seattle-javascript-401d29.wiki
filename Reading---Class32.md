@@ -1,0 +1,4 @@
+# React Forms
+Forms are an important part of many applications which allow users to send data from the front end. A React based approach to creating forms involves creating individual form 'dumb components' and a container component which manages the application state. Callback functions can be used to manage the form events which gives better control over the form elements and data.
+
+React's composition model is particularly great for organizing components as independent functional units which can be pieced together as needed. You can create generic modules for input, select, button, textArea, radio, etc. Once these have been composed, create a generic form container which you can import components as needed. From here, you can then create functions handleSubmit, clearForm, etc. which can be used by the container element to execute desired behavior.
