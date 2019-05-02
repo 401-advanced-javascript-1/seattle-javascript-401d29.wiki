@@ -1,4 +1,4 @@
-# Breakdown of React CRUD Components
+# Breakdown of React/Redux/CRUD
 
 ## index.js
 Injects your React App components into the root of your index.html file
